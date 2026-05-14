@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "页签快查小助手",
+  "version": "1.0",
+  "description": "侧边栏展示所有标签页，支持搜索过滤和快速跳转",
+  "permissions": ["tabs"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon.png",
+      "48": "icons/icon.png",
+      "128": "icons/icon.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon.png",
+    "48": "icons/icon.png",
+    "128": "icons/icon.png"
+  }
+}
